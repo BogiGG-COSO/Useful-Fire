@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": "minecraft:charcoal"
+  },
+  "result": {
+    "id": "useful-fire:ash_block",
+    "count": 1
+  }
+}

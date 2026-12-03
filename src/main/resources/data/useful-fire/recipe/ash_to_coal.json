@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:cobblestone",
+    "useful-fire:ash_block"
+  ],
+  "result": {
+    "id": "minecraft:coal_block",
+    "count": 8
+  }
+}
